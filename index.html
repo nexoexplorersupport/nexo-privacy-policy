@@ -75,7 +75,7 @@ footer {
 <header>
   <h1>Nexo Explorer</h1>
   <p id="subtitle">Privacy Policy</p>
-  <p id="date">Last updated: December 14, 2026</p>
+  <p id="date">Last updated: December 15, 2026</p>
   <nav class="language" aria-label="Language">
     <button id="btn-en" class="active"
       type="button" onclick="setLanguage('en')">
@@ -194,11 +194,14 @@ https://policies.google.com/privacy</a></p>
 Google Mobile Ads data disclosure</a></p>
 
 <h2>8. Advertising Privacy and User Choices</h2>
-<p>Depending on applicable laws and regional requirements,
-users may be presented with privacy notices and consent
-options regarding advertising-related data processing.</p>
-<p>Where required, consent must be obtained before
-relevant advertising data processing takes place.</p>
+<p>Starting with version 1.9.85, Nexo Explorer uses Google User
+Messaging Platform (UMP) to manage advertising privacy choices.
+At startup, Nexo checks the consent status and requests ads only
+when UMP indicates it can do so.</p>
+<p>Depending on the region and the settings in AdMob, Google
+displays a form where users can choose their advertising privacy
+preferences. When <strong>Privacy options</strong> appears in
+<strong>Settings</strong>, users can open it to change their choices.</p>
 <p>Users may manage available advertising identifiers
 and privacy settings through their Android device settings.</p>
 <p>Additional information:</p>
@@ -362,13 +365,14 @@ https://policies.google.com/privacy?hl=es</a></p>
 Información oficial de Google Mobile Ads</a></p>
 
 <h2>8. Privacidad publicitaria y opciones del usuario</h2>
-<p>Dependiendo de la legislación aplicable y los requisitos
-regionales, los usuarios pueden recibir avisos de privacidad
-y opciones de consentimiento relacionadas con el
-procesamiento de datos publicitarios.</p>
-<p>Cuando sea obligatorio, se deberá obtener el
-consentimiento antes de realizar el procesamiento
-de datos publicitarios correspondiente.</p>
+<p>A partir de la versión 1.9.85, Nexo Explorer utiliza Google User
+Messaging Platform (UMP) para gestionar las preferencias de privacidad
+publicitaria. Al iniciar, Nexo consulta el estado del consentimiento
+y solicita anuncios solo cuando UMP indica que puede hacerlo.</p>
+<p>Según la región y la configuración de AdMob, Google muestra
+un formulario para elegir las preferencias de privacidad publicitaria.
+Cuando aparece <strong>Opciones de privacidad</strong> en
+<strong>Ajustes</strong>, el usuario puede abrirlo para cambiar su elección.</p>
 <p>Los usuarios pueden administrar los identificadores
 publicitarios disponibles y las opciones de privacidad
 mediante la configuración de sus dispositivos Android.</p>
@@ -443,8 +447,8 @@ function setLanguage(lang) {
 
   document.getElementById("date").textContent =
     english
-      ? "Last updated: December 14, 2026"
-      : "Última actualización: 14 de diciembre de 2026";
+      ? "Last updated: December 15, 2026"
+      : "Última actualización: 15 de diciembre de 2026";
 
   document.documentElement.lang = lang;
 }
